@@ -1,3 +1,5 @@
+![My Screen](./public/preview.jpg)
+
 # Creative DEN
 
 Creative DEN is my ReactJS project for the SoftUni ReactJS Regular Exam 2026.
